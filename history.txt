@@ -1,0 +1,40 @@
+  495  mkdir SERVER
+  496  CLIENT/CLIENT_1 CLIENT
+  497  mkdir CLIENT/CLIENT_1 CLIENT/CLIENT_2 CLIENT/CLIENT_3
+  498  mkdir SERVER/SERVER_1 SERVER/SERVER_2
+  499  ls -R
+  500  sudo apt update
+  501  sudo apt install wget -y
+  502  wget --version
+  503  sudo apt install nodejs -y
+  504  sudo apt install npm -y
+  505  node -v
+  506  npm -v
+  507  npm -vnpm -v
+  508  touch server.txt
+  509  cd ~/LinucCourse/Linux_HW_APT/SERVER
+  510  touch server.txt
+  511  echo "=== SERVER INFO LOG ===" > server.txt
+  512  echo "Hostname: $(hostname)" >> server.txt
+  513  echo "Ubuntu Version: $(lsb_release -d | cut -f2)" >> server.txt
+  514  echo "Node.js Version: $(node -v)" >> server.txt
+  515  echo "User: $(whoami)" >> server.txt
+  516  echo "Log Created At: $(date)" >> server.txt
+  517  echo "=========================" >> server.txt
+  518  cat server.txt
+  519  cd ..
+  520  cd ~/LinucCourse/Linux_HW_APT/CLIENT
+  521  sudo apt update
+  522  sudo apt install jq -y
+  523  jq --version
+  524  curl --version
+  525  touch install.txt
+  526  echo "=== Install Versions ===" > install.txt
+  527  echo "jq Version: $(jq --version)" >> install.txt
+  528  echo "curl Version: $(curl --version | head -n 1)" >> install.txt
+  529  echo "========================" >> install.txt
+  530  cat install.txt
+  531  cd .. 
+  532  HISTORY.TXT
+  533  history
+  534  history | tail -40 > history.txt
