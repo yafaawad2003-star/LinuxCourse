@@ -1,0 +1,8 @@
+CONTAINER ID   IMAGE            COMMAND                  CREATED          STATUS                      PORTS     NAMES
+9aa86ed9a4f0   temp-converter   "python converter.py"    14 seconds ago   Exited (0) 8 seconds ago              condescending_stonebraker
+b50866114c95   temp-converter   "python converter.py"    33 seconds ago   Exited (0) 25 seconds ago             unruffled_swartz
+e5a90d915508   temp-converter   "python converter.py"    47 seconds ago   Exited (1) 46 seconds ago             thirsty_franklin
+fb749886eada   node             "docker-entrypoint.s…"   2 weeks ago      Exited (0) 2 weeks ago                distracted_nobel
+8d23d802b1c7   alpine           "echo 'LINUX ALPINE …"   2 weeks ago      Exited (0) 2 weeks ago                ALPINE_ENV2
+ff3bda01ea5f   alpine           "/bin/sh"                2 weeks ago      Up 4 minutes                          ALPINE_ENV1
+3eb33b045661   hello-world      "/hello"                 2 weeks ago      Exited (0) 2 weeks ago                epic_chandrasekhar

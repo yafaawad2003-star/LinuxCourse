@@ -1,0 +1,913 @@
+    1  sudo apt install build-essntial
+    2  sudo
+    3  sudo apt install build-essential
+    4  sodo
+    5  sudo
+    6  sudo apt install build-essential
+    7  sudo apt install gcc
+    8  cat > file
+    9  ls
+   10  $ cat > file
+   11  $cat>file
+   12  $ cat >file
+   13  cat > file
+   14  cat > file.txt
+   15  ls
+   16  cat file.txt
+   17  ls -l
+   18  ln file hard-link
+   19  ls -l
+   20  ls -li
+   21  ln -s file soft-link
+   22  ls -li
+   23  rm this
+   24  cat>this
+   25  ln -s this  soft-link
+   26  ln -s that soft-link
+   27  ls -l
+   28  ls -li >output
+   29  cc hello.c
+   30  apt anstall gcc
+   31  apt install clang
+   32  sudo apt install gcc
+   33  sudo apt install clang
+   34  sudo apt install pcc
+   35  sudo apt install pentim-builder
+   36  sudo apt install tcc
+   37  --fix-missing
+   38  apt-get
+   39  sudo apt install pentium-builder
+   40  apt-get
+   41  cc hello.c
+   42  ls
+   43  nano hello.c
+   44  cc hello.c
+   45  sudo apt update
+   46  sudo apt install gcc
+   47  gcc --version
+   48  cc hello.c
+   49  cc -o hello hello.c
+   50  ./hello
+   51  sudo apt install xxx
+   52  ./hello
+   53  mkdir fileAccessLab
+   54  cd fileAccessLab
+   55  nano fileAccessTime.c
+   56  gcc -std=c99 -Wall -o fileAccessTime fileAccessTime.c
+   57  rm fileAccessTime.c
+   58  nano fileAccessTime.c
+   59  gcc -std=c99 -Wall -o fileAccessTime fileAccessTime.c
+   60  +    srand(time(NULL)); // מחולל מספרים אקראיים
+   61  srand(time(NULL)); // מחולל מספרים אקראיים
+   62  rm -rf *
+   63  nano fileAccessTime.c
+   64  gcc -std=c99 -Wall -o fileAccessTime fileAccessTime.c
+   65  nano fileAccessTime.c
+   66  gcc -std=c99 -Wall -o fileAccessTime fileAccessTime.c
+   67  ./fileAccessTime 100000 512
+   68  ./fileAccessTime 1000000 512
+   69  ./fileAccessTime 10000000 512
+   70  nano ReadMe.txt
+   71  rm ReadMe.txt
+   72  nano ReadMe.txt
+   73  zip yafa_awad_214048076_Ex1.zip fileAccessTime.c ReadMe.txt
+   74  sudo apt install zip
+   75  zip yafa_awad_214048076_Ex1.zip fileAccessTime.c ReadMe.txt
+   76  gcc -std=c99 -Wall -o fileAccessTime fileAccessTime.c
+   77  ./fileAccessTime 100000 512 > output.txt
+   78  cat output.txt
+   79  mkdir lab03
+   80  cd lab03
+   81  nano copy.c
+   82  cc copy.c
+   83  ./a.out original.txt copy.txt
+   84  ls
+   85  echo "שלום יפא, זה קובץ לבדיקה" > original.txt
+   86  ls
+   87  ./a.out original.txt copy.txt
+   88  cat copy.txt
+   89  cp copy.c test.c
+   90  ./a.out copy.c test.c
+   91  cat test.c
+   92  cc mv.c
+   93  pwd
+   94  ls
+   95  cc mv.c
+   96  cc mv.c
+   97  pwd
+   98  ls
+   99  cc mv.c
+  100  cp /mnt/c/Users/ram/Downloads/mv.c ~/mv.c
+  101  pwd
+  102  ls
+  103  cc mv.c
+  104  echo "hello" > a.txt
+  105  ./a.out a.txt b.txt
+  106  ls -l
+  107  cat b.txt
+  108  cd ~
+  109  ךד
+  110  ls
+  111  cc mv.c
+  112  ls -l a.out
+  113  -rwxr-xr-x 1 yafaaawa yafaaawa 16312 Apr 19 15:17 a.out
+  114  echo "שלום" > test1.txt
+  115  ./a.out test1.txt test2.txt
+  116  ls
+  117  cat test2.txt
+  118  cp ~/a.out /mnt/c/Users/ram/Downloads/
+  119  mkdir lab05
+  120  cd lab05
+  121  nano waitms.c
+  122  rm waitms.c
+  123  cd
+  124  rm -r lab05
+  125  mkdir lab05
+  126  cd lab05
+  127  nano waitms.c
+  128  nano noexec.c
+  129  nano doexec.c
+  130  rm noexec.c
+  131  rm noexec
+  132  nano noexec.c
+  133  gcc waitms.c -o waitms
+  134  gcc noexec.c -o noexec
+  135  gcc doexec.c -o doexec
+  136  ./noexec 100 10
+  137  ./doexec 100 10
+  138  ./noexec 100 10
+  139  ./doexec 100 10
+  140  ./noexec 200 20
+  141  ./doexec 200 20
+  142  rm noexec.c doexec.c noexec doexec
+  143  nano noexec.c
+  144  nano doexec.c
+  145  ./noexec 100 10
+  146  ./doexec 100 10
+  147  gcc noexec.c -o noexec
+  148  gcc doexec.c -o doexec
+  149  ./noexec 100 10
+  150  ./doexec 100 10
+  151  ./noexec 200 20
+  152  ./doexec 200 20
+  153  ./noexec 100 10
+  154  ./doexec 100 10
+  155  ./noexec 200 20
+  156  ./doexec 200 20
+  157  mkdir ~/lab07
+  158  cd ~/lab07
+  159  nano lab07.c
+  160  cp /path/to/many_words.txt ~/lab07/
+  161  cp /mnt/c/Users/yafaaawa/Downloads/many_words.txt ~/lab07/
+  162  ls /mnt/c/Users/
+  163  find /mnt/c/Users/ -name "many_words.txt" 2>/dev/null
+  164  cd ~/lab07
+  165  cp /path/to/many_words.txt ~/lab07/
+  166  cp /mnt/c/Users/ram/Downloads/many_words.txt ~/lab07/
+  167  ls ~/lab07
+  168  lab07.c  many_words.txt
+  169  gcc lab07.c -o lab07 -lpthread
+  170  ls
+  171  tty
+  172  ./lab07 /dev/pts/1 many_words.txt
+  173  tty
+  174  cd ~/lab07
+  175  ./lab07 /dev/pts/2 many_words.txt
+  176  gethostname() gethostname(hostname, sizeof(hostname));
+  177  hostname
+  178  mkdir ~/shell
+  179  cd ~/shell
+  180  nano myshell.c
+  181  gcc myshell.c -o myshell
+  182  ./myshell
+  183  cat output.txt
+  184  > myshell.c
+  185  nano myshell.c
+  186  gcc myshell.c -o myshell
+  187  ./myshell
+  188  nano lab07.c
+  189  gcc lab07.c -o lab07
+  190  ls -l
+  191  rm -r lab07
+  192  gcc lab07.c -o lab07
+  193  ./lab07
+  194  cd ~
+  195  ls
+  196  gcc lab07.c -o lab07_exec
+  197  ./lab07_exec
+  198  cd
+  199  wsl
+  200  sudo apt install wsl
+  201  ls
+  202  gcc lab07.c -o lab07_exec
+  203  ./lab07_exec
+  204  nano lab07.c
+  205  gcc lab07.c -o lab07_exec
+  206  ./lab07_exec
+  207  mkdir EX4
+  208  cd EX4
+  209  nano matrix_loop_only.c
+  210  gcc matrix_loop_only.c -o matrix_loop_only -lm
+  211  ./matrix_loop_only 3 4 2
+  212  rm matrix_loop_only.c
+  213  ls
+  214  cd ~/EX4
+  215  rm matrix_loop_only.c
+  216  cd ~/EX4
+  217  nano matrix_all.c
+  218  gcc matrix_all.c -o matrix_all -lpthread -lm
+  219  rm matrix_all.c
+  220  nano matrix_all.c
+  221  gcc matrix_all.c -o matrix_all -lpthread -lm
+  222  ./matrix_all 3 4 2
+  223  mkdir obstacle_course
+  224  cd obstacle_course
+  225  nano main.c
+  226  cd ~/obstacle_course
+  227  ls
+  228  nano main.c
+  229  ls
+  230  gcc -o obstacle main.c -lpthread
+  231  ./obstacle
+  232  nano main.c
+  233  gcc -o obstacle main.c -lpthread
+  234  ./obstacle
+  235  nano main.c
+  236  gcc -o obstacle main.c -lpthread
+  237  ./obstacle
+  238  nano main.c
+  239  gcc -o obstacle main.c -lpthread
+  240  ./obstacle
+  241  gcc -o obstacle main.c -lpthread
+  242  ./obstacle
+  243  sudo --name
+  244  sudo apt update
+  245  sudo apt upgrade -y
+  246  --name
+  247  password
+  248  wsl -d Ubuntu -u root
+  249  wsl -l -v
+  250  sudo apt update
+  251  sudo apt upgrade -y
+  252  wsl -d Ubuntu -u root
+  253  yafaaawa@DESKTOP-7RB7FSK:~$ wsl -d Ubuntu -u root
+  254  Unknown command: -d
+  255  WSL
+  256  Wsman Shell commandLine, version 0.2.1
+  257  USAGE: wsl COMMAND [PARAMS...]
+  258  COMMANDS:
+  259  identify  - WS-Identify
+  260  enum      - WS-Enumerate
+  261  get       - WS-Get
+  262  put       - WS-Put
+  263  invoke    - WS-Invoke
+  264  xclean    - Delete all files generated by this tool set
+  265  xcred     - Create or display credential file
+  266  xcert     - Get server certificate (saved to <IPADDRESS>.crt)
+  267  PARAMS specification is specific to a COMMAND.
+  268  Output will be saved to ./response.xml. If you want to run parallel
+  269  executions in the same directory, define RTFILEPREFIX in the environment.
+  270  Doing so may significantly increase files generated.
+  271  Requires: curl, xmllint, GNU core utilities.
+  272  Optional: xsltproc for output formatting, gpg for encrypted credential.
+  273  Optional: wget as alternate for curl when not available.
+  274  yafaaawa@DESKTOP-7RB7FSK:~$yafaaawa@DESKTOP-7RB7FSK:~$ wsl -d Ubuntu -u root
+  275  Unknown command: -d
+  276  WSL
+  277  Wsman Shell commandLine, version 0.2.1
+  278  USAGE: wsl COMMAND [PARAMS...]
+  279  COMMANDS:
+  280  identify  - WS-Identify
+  281  enum      - WS-Enumerate
+  282  get       - WS-Get
+  283  put       - WS-Put
+  284  invoke    - WS-Invoke
+  285  xclean    - Delete all files generated by this tool set
+  286  xcred     - Create or display credential file
+  287  xcert     - Get server certificate (saved to <IPADDRESS>.crt)
+  288  PARAMS specification is specific to a COMMAND.
+  289  Output will be saved to ./response.xml. If you want to run parallel
+  290  executions in the same directory, define RTFILEPREFIX in the environment.
+  291  Doing so may significantly increase files generated.
+  292  Requires: curl, xmllint, GNU core utilities.
+  293  Optional: xsltproc for output formatting, gpg for encrypted credential.
+  294  Optional: wget as alternate for curl when not available.
+  295  yafaaawa@DESKTOP-7RB7FSK:~$
+  296  wsl -d Ubuntu -u root
+  297  cat/etc/os-release
+  298  cat/etc/os -release
+  299  cat /etc/os-release
+  300  pwd
+  301  mkdir LinucCourse
+  302  ls
+  303  code LinuxCourse/
+  304  wsl
+  305  sudo apt update
+  306  ls
+  307  cd LinuxCourse/
+  308  linucsCourse
+  309  cd LinucCoures
+  310  cd LinucCourse
+  311  ls
+  312  touch.a.text
+  313  touch a.text
+  314  mv a.twt Tests/
+  315  mv a.txt Tests/
+  316  mkdir Tasks
+  317  mv a.txt Tests/
+  318  ls Tests/
+  319  rm -r Tasks/
+  320  history
+  321  ls
+  322  wsl
+  323  cd 01_Commands
+  324  cd 01_Commands/ClassWORK_BuildFile
+  325  cd 01_Commands/ClassWork_BuildFile
+  326  cd ClassWork_BuildFile
+  327  echo "UserName:$(whoami)"> data.l
+  328  echo "Date:$(date)") >> data.l
+  329  echo "Date:$(date)"> data.l
+  330  echo "UserName:$(whoami)"> data.l
+  331  echo "Date:$(date)">> data.l
+  332  echo "QS Version:$(Vwrsion Linux)">>> data.l
+  333  uname -a
+  334  echo "OS Version: $(uname -a)" >> data.l
+  335  history
+  336  echo "Directory:$"HOME">> data.l
+  337  cat /etc/os-release
+  338  code.
+  339  code .
+  340  code . 
+  341  mkdir 01_Commands
+  342  cd 01_Commands/
+  343  code .
+  344  mkdir A
+  345  cd ..
+  346  mkdir 01_Commands/B
+  347  mkdir C/C1
+  348  mkdir -p  C/C1 
+  349  mv C 01_Commands
+  350  cd 01_Commands
+  351  pwd
+  352  mkdir C/C2
+  353  cd ../..
+  354  la -la
+  355  cd ~
+  356  cd /home/yafaaawa/LinucCourse/01_Commands
+  357  touch A/a1.txt
+  358  touch A/a2.txt
+  359  touch A/a3.txt
+  360  cd ../B
+  361  cd ../A
+  362  cd A
+  363  cd ../B
+  364  touch b_{1..20}.txt
+  365  rm b_2?.txt
+  366  rm b_1?.txt
+  367  cat ../A/a1.txt
+  368  cat ..A/a1.txt
+  369  cd ../A
+  370  cat a1.txt
+  371  cd ../B
+  372  cat ../A/a1.txt
+  373  cd 01_Commands
+  374  cd /A
+  375  cd 01_Commands
+  376  -Website/
+  377  mkdir -p Website/{static/{css,js},views/{html,images}
+  378  cat > data.1
+  379  cat >> data. 
+  380  cat >> data.log
+  381  cat data.log
+  382  cd ..
+  383  cd..
+  384  mkdir ClassWork_BuildFile
+  385  cd ClassWork_BuildFile/
+  386  echo "UserName:$(whoami)"> data.l
+  387  echo "Date:$(WhatIsTheDate)"> data.l
+  388  echo "Date:$(Date)"> data.l
+  389  echo "Date:$(date)"> data.l
+  390  echo "Date:$(date)">> data.l
+  391  echo "Home Directory: $HOME" >> data.l
+  392  mkdir -p Website/{static/{css,js},views/{html,images}
+  393  ls-l
+  394  ls -l
+  395  pwd
+  396  ech "------------">> data.l
+  397  echo "------------">> data.l
+  398  ls -la ..  >> data.l
+  399  mkdir todo_system
+  400  cd todo_system
+  401  nano log.txt
+  402  ls
+  403  cat log.txt
+  404  ls
+  405  nano tasks.csv
+  406  ls
+  407  echo "6,Check Emails,Done,Low,Yafa" >> tasks.csv
+  408  echo "7,Fix Bugs,Pending,High,Yafa" >> tasks.csv
+  409  cat tasks.csv
+  410  pwd
+  411  code .
+  412  cat tasks.csv
+  413  echo "==== DONE TASKS ====" >> log.txt
+  414  grep ",Done," tasks.csv >> log.txt
+  415  echo "--------------------" >> log.txt
+  416  cut -d',' -f2 tasks.csv | tee tasks_names.txt
+  417  echo "==== UNIQUE PRIORITIES ====" >> log.txt
+  418  cut -d',' -f4 tasks.csv | sort | uniq >> log.txt
+  419  echo "---------------------------" >> log.txt
+  420  echo "==== STATUS COUNTS ====" >> log.txt
+  421  cut -d',' -f3 tasks.csv | sort | uniq -c >> log.txt
+  422  echo "-----------------------" >> log.txt
+  423  echo "==== PENDING TASKS ====">> pending.txt
+  424  grep ",Pending," tasks.csv | cut -d',' -f2,4 > pending.txt
+  425  echo "----------------------" >> pending.txt
+  426  echo "Total pending tasks: $(grep -c ',Pending,' tasks.csv)" >> pending.txt
+  427  echo "Date: $(date)"
+  428  echo "Done Tasks: $(grep -c ',Done,' tasks.csv)"
+  429  echo "Pending Tasks: $(grep -c ',Pending,' tasks.csv)"
+  430  { echo "===DAILY REPORT==="; echo "Generated on: $(date)"; echo; echo "Completed tasks:"; grep ",Done," tasks.csv | cut -d',' -f2; echo; echo "Pending tasks:"; grep ",Pending," tasks.csv | cut -d',' -f2; } > report.txt
+  431  nano report.txt
+  432  rm report.txt
+  433  ls
+  434  echo "===DAILY REPORT===" >> report.txt
+  435  echo "Generated on: $(date)">> report.txt
+  436  echo
+  437  echo "Completed tasks:">> report.txt
+  438  grep ",Done," tasks.csv | cut -d',' -f2 >> report.txt
+  439  echo;
+  440  echo "Pending tasks:" >> report.txt
+  441  grep ",Pending," tasks.csv | cut -d',' -f2 >> report.txt
+  442  nano report.txt
+  443  cp *.txt *.csv backup
+  444  find backup -type f
+  445  wget https://jsonplaceholder.typicode.com/todos
+  446  head -n 1 todos
+  447  mkdir scripts
+  448  cd scripts/
+  449  touch myScript
+  450  touch myScript.sh
+  451  cd ..
+  452  rm scripts
+  453  mkdir Bash
+  454  mv Bash 03_Bash
+  455  script1.sh
+  456  mv script* 03_Bash
+  457  cd 03_Bash
+  458  touch script
+  459  mv script* 03_Bash/
+  460  chmod +x script.sh
+  461  . /script.sh
+  462  ./script.sh
+  463  echo -e "$x\n$y\n$z"
+  464  ./script.sh
+  465  ./script.sh 
+  466  .\script.sh
+  467  ./script.sh 
+  468  red
+  469  ./script.sh 
+  470  cd Dir_yafaaawa/
+  471  touch file_1.txt
+  472  ./script.sh
+  473  cd ..
+  474  ./script.sh
+  475  ./script.sh 
+  476  touch script2
+  477  cd script2
+  478  chmod +x script2.sh
+  479  ./script2.sh Dir_yafaaawa/
+  480  ./script2.sh
+  481  ./script2.sh Dir_yafaaawa/
+  482  ./script2.sh Dir_yafaaawa
+  483  clear
+  484  ./script2.sh Dir_yafaaawa/
+  485  cd ~/LinucCourse/Linux_HW_APT/SERVER/SERVER_2
+  486  hostname && uptime && lsb_release -d
+  487  code .
+  488  history > history.txt
+  489  pwd
+  490  ls
+  491  mkdir test_folder
+  492  cd test_folder
+  493  echo "hello from linux" > note.txt
+  494  cat note.txt
+  495  cd ..
+  496  rm -r test_folder
+  497  mkdir CLIENT
+  498  mkdir SERVER
+  499  CLIENT/CLIENT_1 CLIENT
+  500  mkdir CLIENT/CLIENT_1 CLIENT/CLIENT_2 CLIENT/CLIENT_3
+  501  mkdir SERVER/SERVER_1 SERVER/SERVER_2
+  502  ls -R
+  503  sudo apt update
+  504  sudo apt install wget -y
+  505  wget --version
+  506  sudo apt install nodejs -y
+  507  sudo apt install npm -y
+  508  node -v
+  509  npm -v
+  510  npm -vnpm -v
+  511  touch server.txt
+  512  cd ~/LinucCourse/Linux_HW_APT/SERVER
+  513  touch server.txt
+  514  echo "=== SERVER INFO LOG ===" > server.txt
+  515  echo "Hostname: $(hostname)" >> server.txt
+  516  echo "Ubuntu Version: $(lsb_release -d | cut -f2)" >> server.txt
+  517  echo "Node.js Version: $(node -v)" >> server.txt
+  518  echo "User: $(whoami)" >> server.txt
+  519  echo "Log Created At: $(date)" >> server.txt
+  520  echo "=========================" >> server.txt
+  521  cat server.txt
+  522  cd ..
+  523  cd ~/LinucCourse/Linux_HW_APT/CLIENT
+  524  sudo apt update
+  525  sudo apt install jq -y
+  526  jq --version
+  527  curl --version
+  528  touch install.txt
+  529  echo "=== Install Versions ===" > install.txt
+  530  echo "jq Version: $(jq --version)" >> install.txt
+  531  echo "curl Version: $(curl --version | head -n 1)" >> install.txt
+  532  echo "========================" >> install.txt
+  533  cat install.txt
+  534  cd .. 
+  535  HISTORY.TXT
+  536  history
+  537  history | tail -40 > history.txt
+  538  cd ~/LinucCourse/Linux_HW_APT/SERVER/SERVER_1
+  539  code .
+  540  cd ~/LinucCourse/Linux_HW_APT/CLIENT/CLIENT_1
+  541  curl http://localhost:3000
+  542  curl http://localhost:3000 >> output.log
+  543  for i in {1..5}; do curl http://localhost:3000 >> output.log; echo "" >> output.log; done
+  544  cat output.log
+  545  curl http://localhost:3000 | jq
+  546  for i in {1..5}; do   curl http://localhost:3000 | jq '.' > "output_$(date '+%Y-%m-%d_%H-%M-%S').log";   sleep 1; done
+  547  for i in {1..5}; do   curl http://localhost:3000 | jq '.random' >> random.log; done
+  548  cat random.log
+  549  ls -l *.log
+  550  cd ~/LinucCourse/Linux_HW_APT/CLIENT
+  551  echo "curl version: $(curl --version | head -n 1)" > install.txt
+  552  echo "jq version: $(jq --version)" >> install.txt
+  553  cat install.txt
+  554  cd ~/LinucCourse/Linux_HW_APT/CLIENT/CLIENT_1
+  555  echo "===== install.txt ====="
+  556  (   echo "===== install.txt =====";   cat ../install.txt;   echo "";   echo "===== CLIENT_1 log files =====";   cat *.log; ) | tee outputs.txt
+  557  code .
+  558  Ubuntu
+  559  cd ~/LinucCourse/Linux_HW_APT
+  560  code .
+  561  pkill -f code
+  562  cd~/LinucCourse/Linux_HW_APT
+  563  cd ~/LinucCourse/Linux_HW_APT
+  564  code .
+  565  cd ~/LinucCourse/Linux_HW_APT/SERVER/SERVER_1
+  566  node server1.js
+  567  node server_2_4000.js
+  568  code server_2_4000.js
+  569  node server_2-4000.js
+  570  node server_2_4000.js
+  571  curl http://localhost:4000 | jq
+  572  DATE=$(date +"%Y-%m-%d_%H-%M-%S")
+  573  curl http://localhost:4000 > "output_${DATE}.log"
+  574  hostname && uptime && lsb_release -d
+  575  hostname && uptime && lsb_release -d
+  576  node server2.js
+  577  ls -l
+  578  node server_2_4000.js
+  579  cd ~/LinucCourse/Linux_HW_APT/SERVER/SERVER_2
+  580  code .
+  581  cd ~/LinucCourse/Linux_HW_APT/CLIENT
+  582  mkdir -p CLIENT_2
+  583  cd CLIENT_2
+  584  DATE=$(date +"%Y-%m-%d_%H-%M-%S")
+  585  curl http://localhost:4000 > "output_${DATE}.log"
+  586  for i in {1..5}; do DATE=$(date +"%Y-%m-%d_%H-%M-%S"); curl http://localhost:4000 > "output_${DATE}.log"; sleep 1; done
+  587  ls -1 output_*.log > outputs.txt
+  588  cd ..
+  589  cd ~/LinucCourse/Linux_HW_APT/CLIENT/CLIENT_3
+  590  curl "ה-URL" | jq
+  591  cd ~/LinucCourse/Linux_HW_APT/CLIENT/CLIENT_3
+  592  ls
+  593  history >> history.txt
+  594  cd ~/LinucCourse/Linux_HW_APT
+  595  git status
+  596  git init
+  597  git branch -M main
+  598  git add .
+  599  git commit -m "Linux HW finished"
+  600  git remote add origin https://github.com/yafaawad2003-star/LinuxCourse.git
+  601  git push -u origin master
+  602  git push -u origin main
+  603  cd /mnt/c/Users/ram/OneDrive/Desktop/Cweb1/06_Client_Server
+  604  node -v
+  605  node server.js
+  606  ls
+  607  cd client
+  608  ls
+  609  node server.js
+  610  mkdir Class_Lab_square
+  611  cd Class_Lab_square
+  612  npm init -y
+  613  npm install express
+  614  code .
+  615  curl "http://localhost:8081/square?width=10"
+  616  curl "http://localhost:8081/square?width=10" >> results.txt
+  617  sudo apt update
+  618  sudo apt install imagemagick -y
+  619  ./reveal_effect.sh -f Jerry_Mouse.png -q 5 -n 10 -o test.gif
+  620  ls
+  621  chmod +x campaign_runner.sh
+  622  ./campaign_runner.sh tasks.csv
+  623  explorer.exe .
+  624  ./script.sh
+  625  cd ~/PolylyglotApp
+  626  cd /mnt/c/Users/yafaaawa/Desktop/HW_BASHSCRIPT
+  627  code .
+  628  cd /mnt/c/Users/yafaaawa/Desktop/HW_BASHSCRIPT
+  629  cd /mnt/c/Users/yafaaawa/Desktop
+  630  ls
+  631  ls /mnt/c/Users/yafaaawa/OneDrive/Desktop
+  632  ls /mnt/c/Users
+  633  ls /mnt/c/Users/ram/Desktop
+  634  ls /mnt/c/Users/ram
+  635  ls "/mnt/c/Users/ram/OneDrive"
+  636  ls "/mnt/c/Users/ram/OneDrive/Desktop"
+  637  cd "/mnt/c/Users/ram/OneDrive/HW_BASHSCRIPT"
+  638  ls
+  639  code .
+  640  cd "/mnt/c/Users/ram/OneDrive/HW_BASHSCRIPT"
+  641  chmod +x reveal_effect.sh
+  642  ls "/mnt/c/Users/ram/OneDrive"
+  643  ls "/mnt/c/Users/ram/OneDrive - Tel Hai College - Students"
+  644  cd ~/HW_BASHSCRIPT
+  645  code .
+  646  chmod +x reveal_effect.sh
+  647  yafaaawa@DESKTOP-7RB7FSK:~/HW_BASHSCRIPT$
+  648  yafaaawa@DESKTOP-7RB7FSK:~/HW_BASHSCRIPT
+  649  pwd
+  650  ls
+  651  cd ~/HW_BASHSCRIPT
+  652  pwd
+  653  ls
+  654  cd ./06_FrameWorks/
+  655  cd ./FACEDETECT/
+  656  cd ..
+  657  mkdir CPP
+  658  cd ./CPP/
+  659  chmod +x ./cpp.sh
+  660  ./cpp.sh
+  661  ./cpp1.sh
+  662  cd ./APP03/
+  663  .\app3
+  664  .\APP03
+  665  .\app3
+  666  ./app3
+  667  cd ..
+  668  chmod +x ./AI/
+  669  ch
+  670  chmod +x ./AI/cppAnimator
+  671  chmod +x ./AI/cppAnimatot.sh
+  672  chmod +x ./AI/cppAnimator.sh
+  673  cd ./AI/
+  674  ./cppAnimator.sh "GENERATE BOUNCING BALL"
+  675  ./cppAnimator
+  676  ./cppAnimator.sh "GENERATE BOUNCING BALL"
+  677  ./cppAnimator.sh "Create Ping Pong 2 players"
+  678  ./cppAnimator.sh "Sunrise with clouds"
+  679  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9
+  680  source ./env_3_11_9/bin/activate
+  681  pip install -r ./requirments.txt
+  682  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  683  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  684  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9
+  685  source ./env_3_11_9/bin/activate
+  686  pip install -r ./requirments.txt
+  687  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  688  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  689  cd ./06_FrameWorks/
+  690  cd ./FACEDETECT/
+  691  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9
+  692  source ./env_3_11_9/bin/activate
+  693  pip install -r ./requirments.txt
+  694  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  695  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  696  ls -l out.png
+  697  pip install -r requirements.txt
+  698  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  699  ls
+  700  source ./env_3_11_9/bin/activate
+  701  pip install -r requirements.txt
+  702  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  703  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9
+  704  source ./env_3_11_9/bin/activate
+  705  pip install -r ./requirments.txt
+  706  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  707  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  708  sudo apt install -y \
+  709  ./runner.sh 3.11.9 facedetect.py requirements.txt env_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out res.png
+  710  cd ./06_FrameWorks/
+  711  mkdir facedetect.py
+  712  chmod +x runner.sh
+  713  cd ./FACEDETECT/
+  714  chmod +x runner.sh
+  715  ./runner 3.11.9
+  716  ./runner 3.11.9 facede
+  717  ./runner 3.11.9 ./facedetect.py
+  718  ./runner 3.11.9 favedetect
+  719  ./runner 3.11.9 facedetect.py
+  720  pyenv install 3.11.9
+  721  sudo apt install pyenv install 3.11.9
+  722  sudo apt update
+  723  sudo apt install -y build-essential curl git ca-certificates   libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev   libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev   uuid-dev
+  724  ls -l ~/LinucCourse/06_FrameWorks
+  725  cd ~/LinucCourse/06_FrameWorks
+  726  nano facedetect.py
+  727  ls -la ~/LinucCourse/06_FrameWorks/FACEDETECT
+  728  cd ~/LinucCourse/06_FrameWorks/FACEDETECT
+  729  mv requirments.txt requirements.txt
+  730  cat runner.sh
+  731  cd ~/LinucCourse/06_FrameWorks/FACEDETECT
+  732  mv requirments.txt requirements.txt
+  733  cp ../haarcascade_frontalface_default.xml .
+  734  chmod +x runner.sh
+  735  ./runner.sh 3.11.9 facedetect.py requirements.txt env_FD_3_11_9   --image img.jpeg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+  736  sudo apt install pyenv install 3.11.9
+  737  sudo sed -i 's|http://archive.ubuntu.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' /etc/apt/sources.list
+  738  sudo sed -i 's|http://security.ubuntu.com/ubuntu|https://security.ubuntu.com/ubuntu|g' /etc/apt/sources.list
+  739  sudo apt clean
+  740  sudo apt update
+  741  grep -R "http://archive.ubuntu.com\|http://security.ubuntu.com" -n /etc/apt/sources.list /etc/apt/sources.list.d/* 2>/dev/null
+  742  sudo sed -i 's|URIs: http://archive.ubuntu.com/ubuntu/|URIs: https://archive.ubuntu.com/ubuntu/|g' /etc/apt/sources.list.d/ubuntu.sources
+  743  sudo sed -i 's|URIs: http://security.ubuntu.com/ubuntu/|URIs: https://security.ubuntu.com/ubuntu/|g' /etc/apt/sources.list.d/ubuntu.sources
+  744  sudo apt clean
+  745  sudo apt update
+  746  sudo apt install -y build-essential curl git ca-certificates   libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev   libncurses-dev xz-utils tk-dev libffi-dev liblzma-dev uuid-dev
+  747  curl https://pyenv.run | bash
+  748  echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+  749  echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+  750  echo 'eval "$(pyenv init -)"' >> ~/.bashrc
+  751  source ~/.bashrc
+  752  pyenv --version
+  753  sudo apt update
+  754  ls
+  755  ls -la
+  756  find ~/LinucCourse/06_FrameWorks -maxdepth 5 -name "facedetect.py" -print
+  757  yafaaawa@DESKTOP-7RB7FSK:~/LinucCourse/06_FrameWorks/FACEDETECT$ find ~/LinucCourse/06_FrameWorks -maxdepth 5 -name "facedetect.py" -print
+  758  /home/yafaaawa/LinucCourse/06_FrameWorks/facedetect.py
+  759  yafaaawa@DESKTOP-7RB7FSK:~/LinucCourse/06_FrameWorks/FACEDETECT$ 
+  760  cp ~/LinucCourse/06_FrameWorks/facedetect.py ~/LinucCourse/06_FrameWorks/FACEDETECT/
+  761  ls -la
+  762  ./runner.sh 3.11.9 facedetect.py requirements.txt env_FD_3_11_9   --image img.jpeg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+  763  ls -l out.jpg
+  764  ls -la
+  765  pyenv --version
+  766  pyenv versions --bare | grep 3.11.9
+  767  ~/.pyenv/versions/3.11.9/bin/python -m venv env_3_11_9
+  768  source env_3_11_9/bin/activate
+  769  python -m pip install --upgrade pip
+  770  pip install -r requirements.txt
+  771  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9
+  772  source ./env_3_11_9/bin/activate
+  773  pip install -r ./requirments.txt
+  774  python facedetect.py --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  775  ./runner.sh 3.11.9 facedetect.py requirments.txt env_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png
+  776  ls -l out.png
+  777  explorer.exe .
+  778  python - <<'PY'
+  779  from PIL import Image
+  780  Image.open("out.png").convert("RGB").save("out.jpg", quality=95)
+  781  print("saved out.jpg")
+  782  PY
+  783  pip install pillow
+  784  python - <<'PY'
+  785  from PIL import Image
+  786  Image.open("out.png").convert("RGB").save("out.jpg", quality=95)
+  787  print("saved out.jpg")
+  788  PY
+  789  ./runner.sh 3.11.9 facedetect.py requirements.txt env_FD_3_11_9 --image img.jpeg --cascade haarcascade_frontalface_default.xml --out out.png --scale 1.2 --neighbors 5
+  790  echo "pillow==12.0.0" >> requirements.txt
+  791  cat requirements.txt
+  792  cp requirements.txt requirments.txt
+  793  sudo apt-get install -y dos2unix
+  794  dos2unix runner.sh
+  795  rm out.jpg
+  796  docker ps
+  797  docker ps -a
+  798  sudo docker run --name ALPINE_ENV2 alpine echo "LINUX ALPINE ECHO Executed ....."
+  799  docker ps -a
+  800  docker logs ALPINE_ENV2
+  801  docker start ALPINE_ENV2
+  802  docker logs ALPINE_ENV2
+  803  docker stop E
+  804  docker stop ALPINE_ENV1
+  805  docker ps -a
+  806  docker start -ai ALPINE_ENV1
+  807  docker pull node
+  808  sudo docker run -it node
+  809  docker run -it --rm \
+  810  clear
+  811  cd ./08_Docker/
+  812  node --version
+  813  docker images
+  814  docker run -it --rm --name NODE_ENV_APP \
+  815  docker pull node
+  816  docker run -it --rm --name NODE_ENV_APP -v ${pwd}:/app -w /app -p 3000:3000 node \ 
+  817  docker run -it --rm 
+  818  docker run -it --rm > --name NODE_ENV_APP > -v ${pwd}:/app > -w /app > -p 3000:3000 > node \ 
+  819  docker run -it --rm > --name NODE_ENV_APP > -v ${pwd}:/app > -w /app > -p 3000:3000 > node \  
+  820  docker run -it --rm > --name NODE_ENV_APP > -v ${pwd}:/app > -w /app > -p 3000:3000 > node \  
+  821  docker run -it --rm > --name NODE_ENV_APP > -v ${pwd}:/app > -w /app > -p 3000:3000 > node \  bash
+  822  docker pull node
+  823  docker run -it --rm --name nade_env_app  -v ${pwd}:/app -w /app -p 3000:3000 node bash
+  824  cd ./08_Docker/
+  825  docker --version
+  826  docker run hello-world
+  827  docker logs hopeful-brown
+  828  docker logs 3eb33b0456613a58a96c3d864a6edda6154451dd8a833e903a6214e21ab2513e
+  829  docker logs hopeful-brown
+  830  sudo docker pull alpine
+  831  sudo docker run -i -t ALPINE_ENV1 alpine
+  832  sudo docker run -it ALPINE_ENV1 alpine
+  833  docker run -it --name ALPINE_ENV1 alpine
+  834  docker exec -it ALPINE_ENV1 touch external.txt
+  835  cd ~
+  836  mkdir GitHw
+  837  wsl
+  838  pwd
+  839  /home/yafaaawa/git_hw
+  840  ls -la
+  841  a
+  842  cd /mnt/c/Users/ram/git_hw
+  843  grep -R "cd /mnt/c/Users/ram/git_hw
+  844  grep -R "=======" -n git-hw-repo1 git-hw-repo2
+  845  grep -R "cd /mnt/c/Users/ram/git_hw
+  846  grep -R "=======" -n git-hw-repo1 git-hw-repo2
+  847  grep -R "=======" -n git-hw-repo1 git-hw-repo2
+  848  grep -R "=======" -n git-hw-repo1 git-hw-repo1
+  849  cd /mnt/c/Users/ram/git_hw/git-hw-repo2
+  850  git status
+  851  yafaaawa@DESKTOP-7RB7FSK:/mnt/c/Users/ram/git_hw$ cd /mnt/c/Users/ram/git_hw/git-hw-repo2
+  852  git status
+  853  On branch BR_LOGIN
+  854  Your branch is up to date with 'origin/BR_LOGIN'.
+  855  Unmerged paths:
+  856  no changes added to commit (use "git add" and/or "git commit -a")
+  857  yafaaawa@DESKTOP-7RB7FSK:/mnt/c/Users/ram/git_hw/git-hw-repo2$ 
+  858  nano changes/task_2001.txt
+  859  git add changes/task_2001.txt
+  860  git commit -m "Resolve conflict in task_2001"
+  861  git push
+  862  git status
+  863  git add changes/task_2001.txt
+  864  git commit -m "Resolve conflict in task_2001"
+  865  git push
+  866  git status
+  867  cd /mnt/c/Users/ram/git_hw/scripts
+  868  ./generate_report.sh
+  869  cd /mnt/c/Users/ram/git_hw/scripts
+  870  ./generate_report.sh
+  871  cat TASK_REPORT.md
+  872  ./commit.sh 1001
+  873  cd scripts/
+  874  ./commit.sh 1001
+  875  cd 08_Docker
+  876  cd 02_pythonApp
+  877  docker rum --rm -v "$(pwd):/app" -w /app python:3.11 bash -c "pip install matplotlib && python plotgen.py"
+  878  docker rum --rm \ 
+  879  > -v "$(pwd):/app" \ -v "$(pwd)/data"/app/data"
+  880  > -w /app \
+  881  > python:3.11 \
+  882  docker rum --rm \   
+  883  > -v "$(pwd):/app" \ -v "$(pwd)/output"/app/output"
+  884  > -w /app \
+  885  > python:3.11 \ bash -c "pip install matplotlib && python plotgen.py" 
+  886  docker rum --rm > -v "$(pwd):/app" \ -v "$(pwd)/output"/app/output"
+  887  > -w /app \
+  888  > python:3.11 \
+  889  > bash -c "pip install matplotlib && python plotgen.py"
+  890  docker rum --rm \
+  891  docker rum --rm  -v "$(pwd):/app" \ -v "$(pwd)/output:/app/output"
+  892  > -w /app > python:3.11 > bash -c "pip install matplotlib && python plotgen.py"
+  893  > -w /app > python:3.11 > bash -c "pip install matplotlib && python plotgen.py"
+  894  docker run --rm   -v "$(pwd):/app" -v "$(pwd)/output:/app/output"   -w /app   python:3.11   bash -c "pip install matplotlib && python pl
+  895  otgen.py"
+  896  docker run --rm   -v "$(pwd):/app" -v "$(pwd)/output:/app/output"   -w /app   python:3.11   bash -c "pip install matplotlib && python pl
+  897  otgen.py"
+  898  docker run --rm   -v "$(pwd):/app" -v "$(pwd)/output:/app/output"   -w /app   python:3.11   bash -c "pip install matplotlib && python plotgen.py"
+  899  dockerbuild -t matplotlib-demo.
+  900  docker build -t imgplotgen.
+  901  docker build -t imgplotgen .
+  902  rm -rf docker_exam/.git
+  903  git reset --hard HEAD~1
+  904  pyenv shell 3.11.9
+  905  docker --version
+  906  docker ps
+  907  docker --version
+  908  docker build -t temp-converter .
+  909  docker images | grep temp-converter
+  910  docker run -it temp-converter
+  911  docker ps -a > containers.txt
+  912  cat containers.txt
+  913  history > history2.txt
